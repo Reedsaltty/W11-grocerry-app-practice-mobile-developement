@@ -4,6 +4,10 @@ import 'package:grocery_project/service/grocery_service.dart';
 import 'package:grocery_project/ui/grocery/grocery_form.dart';
 import 'package:grocery_project/ui/grocery/grocery_tile.dart';
 
+
+enum mode{
+  selection, normal
+}
 class GroceryScreen extends StatefulWidget {
   const GroceryScreen({super.key, required this.groceryService});
 
